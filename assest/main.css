@@ -1,0 +1,26 @@
+:root{
+    --maincolor:rgba(251, 46, 134, 1);
+    --mainfot:"Lato", sans-serif;
+
+}
+.nav-link {
+    color: rgba(13, 14, 67, 1);
+}
+.nav-link:hover{
+    color: var(--maincolor)
+}
+.navbar-nav .nav-link.active{
+    color: var(--maincolor);
+}
+.btn {
+    background-color: var(--maincolor);
+}
+.btn:hover{
+    background-color: var(--maincolor);
+}
+.btn:active{
+    background-color: var(--maincolor);
+}
+nav{
+    font-family: var(--mainfot);
+}
